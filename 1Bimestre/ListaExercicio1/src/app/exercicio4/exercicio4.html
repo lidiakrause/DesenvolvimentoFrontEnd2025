@@ -1,0 +1,39 @@
+<div class="cardPrincipal">
+<h2>Calcular Médias</h2>
+
+<div style="margin-bottom: 1rem">
+  <input
+    [(ngModel)]="valor1"
+    class="inputPadrao"
+    type="number"
+    placeholder="Valor 1"
+    style="margin-bottom: 0.5rem"
+  />
+  <input
+    [(ngModel)]="valor2"
+    class="inputPadrao"
+    type="number"
+    placeholder="Valor 2"
+    style="margin-bottom: 0.5rem"
+  />
+  <input
+    [(ngModel)]="valor3"
+    class="inputPadrao"
+    type="number"
+    placeholder="Valor 3"
+    style="margin-bottom: 0.5rem"
+  />
+ 
+</div>
+<button class="botaoPadrao" (click)="calcular()">Calcular</button>
+<div *ngIf="ma !== null" style="martgin-top: 1rem; font-weight: bold">
+  Média Aritimética: {{ ma }}
+  <br/>
+  Média Ponderada: {{ mp }}
+  <br/>
+  Soma das Médias: {{ sm }}
+  <br/>
+  Média das médias: {{ mm }}
+  
+</div>
+</div>

@@ -1,0 +1,23 @@
+<div class="cardPrincipal">
+<h2>Calcular Troco</h2>
+
+<div style="margin-bottom: 1rem">
+  <input
+    [(ngModel)]="valor1"
+    class="inputPadrao"
+    type="number"
+    placeholder="Informe o valor"
+    style="margin-bottom: 0.5rem"
+  />
+  <input
+    [(ngModel)]="valor2"
+    class="inputPadrao"
+    type="number"
+    placeholder="Preço do produto"
+  />
+</div>
+<button class="botaoPadrao" (click)="calcular()">Calcular</button>
+<div *ngIf="resultado !== null" style="martgin-top: 1rem; font-weight: bold">
+  Resultado: {{ resultado }}
+</div>
+</div>

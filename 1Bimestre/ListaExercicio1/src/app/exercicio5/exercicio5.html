@@ -1,0 +1,23 @@
+<div class="cardPrincipal">
+<h2>Calcular  Máximo</h2>
+
+<div style="margin-bottom: 1rem">
+  <input
+    [(ngModel)]="valor1"
+    class="inputPadrao"
+    type="number"
+    placeholder="Valor 1"
+    style="margin-bottom: 0.5rem"
+  />
+  <input
+    [(ngModel)]="valor2"
+    class="inputPadrao"
+    type="number"
+    placeholder="Valor 2"
+  />
+</div>
+<button class="botaoPadrao" (click)="calcular()">Calcular</button>
+<div *ngIf="resultado !== null" style="martgin-top: 1rem; font-weight: bold">
+  Resultado: {{ resultado }}
+</div>
+</div>

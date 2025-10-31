@@ -1,0 +1,17 @@
+<div class="cardPrincipal">
+<h2>Impar</h2>
+
+<div style="margin-bottom: 1rem">
+  <input
+    [(ngModel)]="valor1"
+    class="inputPadrao"
+    type="number"
+    placeholder="Valor 1"
+    style="margin-bottom: 0.5rem"
+  />
+</div>
+<button class="botaoPadrao" (click)="calcular()">Calcular</button>
+<div *ngIf="resultado !== null" style="martgin-top: 1rem; font-weight: bold">
+  Resultado: {{ resultado }}
+</div>
+</div>
